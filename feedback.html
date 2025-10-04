@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+    <link rel="stylesheet" href="feedback.css">
+    <!-- Font Awesome 4 (for fa fa-star) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+<div class='fb-form'>
+  <form action='#' class='form-group'>
+    <h2>Tell us what you think</h2>
+    <input class='form-control' placeholder='Name' type='text'>
+    <input class='form-control' placeholder='Email' type='text'>
+    <textarea class='form-control' id='fb-comment' name='' placeholder='Tell us what you think'></textarea>
+   <div class="rating">
+  <input type="radio" id="star5" name="rating" value="5">
+  <label for="star5" class="fa fa-star"></label>
+
+  <input type="radio" id="star4" name="rating" value="4">
+  <label for="star4" class="fa fa-star"></label>
+
+  <input type="radio" id="star3" name="rating" value="3">
+  <label for="star3" class="fa fa-star"></label>
+
+  <input type="radio" id="star2" name="rating" value="2">
+  <label for="star2" class="fa fa-star"></label>
+
+  <input type="radio" id="star1" name="rating" value="1">
+  <label for="star1" class="fa fa-star"></label>
+</div>
+
+    <input class='form-control btn btn-primary' type='submit'>
+  </form>
+</div>
+<script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+<script src="feedback.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+html, body {
+  height: 100%;
+  width: 100%;
+  background-color: #334;
+  overflow: hidden;
+  color: white;
+  font-family: 'Montserrat', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.fb-form {
+  width: 320px;
+  background: rgba(255,255,255,0.05);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.4);
+}
+
+.fb-form h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.fb-form .form-control {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 5px;
+  outline: none;
+}
+
+.fb-form textarea {
+  height: 80px;
+  resize: none;
+}
+
+.fb-form .btn {
+  background: teal;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.fb-form .btn:hover {
+  background: darkcyan;
+}
+
+/* Star rating system */
+.rating {
+  direction: rtl;  /* Reverse order so first star is leftmost */
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  margin: 10px 0;
+}
+
+.rating input {
+  display: none;
+}
+
+.rating label {
+  font-size: 2em;
+  color: gray;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+/* Hover and checked color */
+.rating label:hover,
+.rating label:hover ~ label,
+.rating input:checked ~ label {
+  color: gold;
+  cursor: pointer;
+}

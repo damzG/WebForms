@@ -1,0 +1,63 @@
+/* body{
+    border: 1px solid black;
+} */
+
+/*
+div {
+width: 200px;
+height: 200px;
+background-color: red;
+transform: translate(50px, 100px); 
+transform: rotate(90deg);
+transform: scale(1.5, 2); }
+*/
+/*moves 50px right, moves 100px down*/
+/*1.5 wide 2 times tall*/
+
+
+/* #red-div {
+  box-sizing: content-box;
+  width: 300px;
+  height: 200px;
+  padding: 20px;
+  border: 4px solid black;
+  margin: 10px;
+  background-color: red;
+  filter: brightness(150%);
+}
+
+#blue-div {
+  box-sizing: border-box;
+  width: 300px;
+  height: 200px;
+  padding: 20px;
+  border: 4px solid black;
+  margin: 10px;
+  background-color: blue;
+  filter: blur(5px);
+} */
+
+main {
+  width: 200px;
+  display: flex;
+  border: 2px solid red;
+  /* flex-flow: column wrap-reverse; Combination of flex-direction and flex-wrap */
+  justify-content: flex-start;
+}
+
+div {
+  width: 80px;
+  height: 50px;
+}
+
+#first-div {
+  background-color: #4d70b2;
+}
+
+#second-div {
+  background-color: #5c4db2;
+}
+
+#third-div {
+  background-color: #4da3b2;
+}

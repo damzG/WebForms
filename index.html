@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Job Application Form</h1>
+    <p>Please enter your following information: </p>
+    <form action="indeed.com" method="post">
+        <fieldset>
+        <label for="name">Enter Your Full Name: 
+        <input type="text" id="name" class="pack" required name="first-name"/>
+        </label>
+        
+        <label for="email">Enter Your Email: 
+        <input type="email" id="email" class="pack" required name="email"/>
+        </label>
+        
+
+        <label for="password">Create new password: 
+        <input type="password" id="password" required pattern="[a-z0-5]{8,}" name="password"/>
+        </label>
+        
+
+        <label for="position">Select From the following: 
+        <select id="position" name="group">
+            <option value="one">First</option>
+            <option value="two">Second</option>
+            <option value="three">Third</option>
+            <option value="four">Four</option>
+            <option value="five">Five</option>
+        </select>
+        </label>
+        </fieldset>
+        
+        <fieldset class="radio-group">
+        <legend>~Employment Selection (Required)~</legend>
+        <label for="radio1"><input type="radio" id="radio1"  name="availability" required class="inline"/> Full-Time:</label>
+        <label for="radio2"><input type="radio" id="radio2" name="availability" required class="inline"/> Part-Time:</label>
+        </fieldset>
+
+        <fieldset>
+        <label for="message">Fill in your reaction: 
+        <textarea id="message" name="message" required></textarea>
+        </label>
+        </fieldset>
+
+        <input type="submit" value="Submit">
+    </form>
+    <!-- <div class="light">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat vel maiores commodi adipisci repudiandae ducimus totam eligendi veritatis, neque magni? Illum est commodi voluptas! Vel dolore commodi reiciendis voluptas error!</p>
+    </div>
+
+    <div class="dark">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae laborum non nihil sequi. Dolore, vitae sint. Temporibus expedita distinctio saepe accusantium incidunt eius fugiat tempore, consequatur mollitia, cumque corrupti amet?</p>
+    </div> -->
+</body>
+</html>

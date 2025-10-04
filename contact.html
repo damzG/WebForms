@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"><title>Contact Form</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="contact.css"/>
+</head>
+<body>
+<div class="form-container">
+    <form><h2>Success Form</h2>
+        <p>Please enter your following information: </p>
+        <fieldset>
+        <label for="name">Enter Your Full Name: 
+                <input type="text" id="name" class="pack" required name="first-name"/>
+                </label>
+                
+                <label for="email">Enter Your Email: 
+                <input type="email" id="email" class="pack" required name="email"/>
+                </label>
+                
+
+                <label for="password">Create new password: 
+                <input type="password" id="password" required pattern="[a-z0-5]{8,}" name="password"/>
+                </label>
+        </fieldset>
+
+        <fieldset>
+            <label for="message">Fill in your reaction: 
+                <textarea id="message" name="message" required></textarea>
+                </label>
+        </fieldset>
+        
+        <button type="submit">Submit</button>
+    </form>
+</div>
+</body>
+
+</html>
